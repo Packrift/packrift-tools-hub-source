@@ -1,0 +1,18 @@
+{
+  "created": "2026-06-04T08:02:09+00:00",
+  "homepage": "https://packrift.com/pages/tools",
+  "name": "packrift-tools-hub-source",
+  "resources": [
+    {
+      "format": "json",
+      "name": "tools-hub-resource-index",
+      "path": "data/tools-hub-resource-index.json"
+    },
+    {
+      "format": "jsonl",
+      "name": "tools-hub-links",
+      "path": "data/tools-hub-links.jsonl"
+    }
+  ],
+  "title": "Packrift Tools Hub Source"
+}

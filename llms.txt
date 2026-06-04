@@ -1,0 +1,5 @@
+# Packrift Tools Hub Source
+
+Canonical hub: https://packrift.com/pages/tools
+
+This public source package summarizes the Packrift tools and research asset hub, including calculators, benchmark resources, source corpora, and agent-commerce discovery resources. It is public-source documentation only and does not contain private commerce data.

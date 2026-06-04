@@ -1,0 +1,13 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "Dataset",
+  "distribution": [
+    {
+      "@type": "Distribution",
+      "downloadURL": "data/tools-hub-resource-index.json",
+      "mediaType": "application/json"
+    }
+  ],
+  "landingPage": "https://packrift.com/pages/tools",
+  "title": "Packrift Tools Hub Source"
+}

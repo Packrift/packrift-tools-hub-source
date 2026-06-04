@@ -1,0 +1,15 @@
+{
+  "excluded": [
+    "Shopify Admin data",
+    "storefront cookies and response headers",
+    "local build scripts and evidence paths",
+    "supplier cost, margin, customer, order, cart, payment, private freight data",
+    "live checkout, shipping-rate, price, inventory, ranking, or endorsement claims"
+  ],
+  "included": [
+    "public route status",
+    "public JSON-LD ItemList rows",
+    "public resource URLs",
+    "public sitemap and robots status"
+  ]
+}

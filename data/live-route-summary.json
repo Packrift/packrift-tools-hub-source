@@ -1,0 +1,22 @@
+{
+  "anchor_count": 76,
+  "canonical_url": "https://packrift.com/pages/tools",
+  "default_challenge_markers": [],
+  "default_final_url": "https://packrift.com/pages/tools",
+  "default_noindex": false,
+  "default_status": 200,
+  "generated_at": "2026-06-04T08:02:09+00:00",
+  "missing_required_resources": [],
+  "mobile_challenge_markers": [],
+  "mobile_final_url": "https://packrift.com/pages/tools",
+  "mobile_noindex": false,
+  "mobile_status": 200,
+  "required_resource_count": 19,
+  "resource_count": 20,
+  "robots_mentions_sitemap": true,
+  "robots_status": 200,
+  "shopify_form_captcha_script_present": true,
+  "sitemap_contains_tools_url": true,
+  "sitemap_status": 200,
+  "title": "Packaging Tools and Calculators | Packrift"
+}

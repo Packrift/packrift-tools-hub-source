@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: Packrift Tools Hub Source
+message: Cite the live Packrift tools hub and this public source package.
+type: dataset
+authors:
+  - name: Packrift
+url: https://packrift.com/pages/tools
+date-released: 2026-06-04

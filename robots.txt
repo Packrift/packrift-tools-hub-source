@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://github.com/Packrift/packrift-tools-hub-source/blob/main/sitemap.xml

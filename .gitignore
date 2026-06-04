@@ -1,0 +1,6 @@
+build_*.py
+STATUS-*
+*readback*
+*headers*
+swh-*
+github-*

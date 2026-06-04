@@ -1,0 +1,146 @@
+{
+  "summary": {
+    "generated_at": "2026-06-04T08:02:09+00:00",
+    "canonical_url": "https://packrift.com/pages/tools",
+    "default_status": 200,
+    "default_final_url": "https://packrift.com/pages/tools",
+    "mobile_status": 200,
+    "mobile_final_url": "https://packrift.com/pages/tools",
+    "title": "Packaging Tools and Calculators | Packrift",
+    "resource_count": 20,
+    "anchor_count": 76,
+    "required_resource_count": 19,
+    "missing_required_resources": [],
+    "default_noindex": false,
+    "mobile_noindex": false,
+    "default_challenge_markers": [],
+    "mobile_challenge_markers": [],
+    "shopify_form_captcha_script_present": true,
+    "sitemap_status": 200,
+    "sitemap_contains_tools_url": true,
+    "robots_status": 200,
+    "robots_mentions_sitemap": true
+  },
+  "resources": [
+    {
+      "position": 1,
+      "name": "Packrift Public Research Asset Index",
+      "url": "https://packrift.github.io/research-assets/",
+      "host": "packrift.github.io"
+    },
+    {
+      "position": 2,
+      "name": "Packaging Benchmark Navigator",
+      "url": "https://packrift-benchmark-navigator.vercel.app/",
+      "host": "packrift-benchmark-navigator.vercel.app"
+    },
+    {
+      "position": 3,
+      "name": "Dimensional Weight Atlas",
+      "url": "https://packrift-dimensional-weight-atlas.vercel.app/",
+      "host": "packrift-dimensional-weight-atlas.vercel.app"
+    },
+    {
+      "position": 4,
+      "name": "Flex Packaging Fit Lab",
+      "url": "https://packrift-flex-packaging-fit-lab.vercel.app/",
+      "host": "packrift-flex-packaging-fit-lab.vercel.app"
+    },
+    {
+      "position": 5,
+      "name": "Agent Discovery Hub",
+      "url": "https://packrift-agent-discovery-hub.vercel.app/",
+      "host": "packrift-agent-discovery-hub.vercel.app"
+    },
+    {
+      "position": 6,
+      "name": "RO-Crate Metadata",
+      "url": "https://packrift.github.io/ro-crate-metadata.json",
+      "host": "packrift.github.io"
+    },
+    {
+      "position": 7,
+      "name": "Packaging Fit Lab",
+      "url": "https://packrift.github.io/packaging-fit-lab/",
+      "host": "packrift.github.io"
+    },
+    {
+      "position": 8,
+      "name": "SKU Fit + Substitution Matrix",
+      "url": "https://packrift-fit-substitution-matrix.vercel.app/",
+      "host": "packrift-fit-substitution-matrix.vercel.app"
+    },
+    {
+      "position": 9,
+      "name": "Packingsolver Fixture Publication Kit",
+      "url": "https://packrift-benchmark-navigator.vercel.app/packingsolver-fixture-publication-kit.html",
+      "host": "packrift-benchmark-navigator.vercel.app"
+    },
+    {
+      "position": 10,
+      "name": "Box Size Calculator",
+      "url": "https://packrift.com/pages/box-size-calculator",
+      "host": "packrift.com"
+    },
+    {
+      "position": 11,
+      "name": "Dimensional Weight Calculator",
+      "url": "https://packrift.com/pages/dimensional-weight-calculator",
+      "host": "packrift.com"
+    },
+    {
+      "position": 12,
+      "name": "Poly Bag Thickness Selector",
+      "url": "https://packrift.com/pages/poly-bag-thickness-selector",
+      "host": "packrift.com"
+    },
+    {
+      "position": 13,
+      "name": "GitHub Pages Calculator Set",
+      "url": "https://packrift.github.io/packaging-calculators/",
+      "host": "packrift.github.io"
+    },
+    {
+      "position": 14,
+      "name": "Packrift Operations Resource Graph",
+      "url": "https://packrift-operations-resource-graph.vercel.app/",
+      "host": "packrift-operations-resource-graph.vercel.app"
+    },
+    {
+      "position": 15,
+      "name": "Packaging Operations Library",
+      "url": "https://packrift.github.io/packaging-operations-library/",
+      "host": "packrift.github.io"
+    },
+    {
+      "position": 16,
+      "name": "Optimization Benchmark Corpus",
+      "url": "https://packrift.github.io/packaging-optimization-benchmark-corpus/",
+      "host": "packrift.github.io"
+    },
+    {
+      "position": 17,
+      "name": "Packaging Procurement Index",
+      "url": "https://packrift.github.io/packaging-procurement-index/",
+      "host": "packrift.github.io"
+    },
+    {
+      "position": 18,
+      "name": "Packaging Dimension Reference",
+      "url": "https://packrift.github.io/packaging-dimension-reference/",
+      "host": "packrift.github.io"
+    },
+    {
+      "position": 19,
+      "name": "Packaging Fulfillment Playbooks",
+      "url": "https://packrift.github.io/packaging-fulfillment-playbooks/",
+      "host": "packrift.github.io"
+    },
+    {
+      "position": 20,
+      "name": "Packrift Packaging Index",
+      "url": "https://packrift-packaging-index.pages.dev/",
+      "host": "packrift-packaging-index.pages.dev"
+    }
+  ]
+}
